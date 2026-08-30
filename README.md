@@ -218,10 +218,13 @@ Generated output SOF/EOL markers using TUSER and TLAST.
 Verified a parameterized 1920×1080 to 1280×720 crop operation through RTL simulation.
 Developed a deterministic AXI4-Stream video testbench for functional verification.
 
-##Author
-
+## Author
 **Pranavi Pagidi**
 
-FPGA Design & Verification Intern — HTIC, IIT Madras Research Park
+FPGA Design & Verification Intern
+HTIC, IIT Madras Research Park
 
-GitHub: pagidipranavidas
+GitHub: [pagidipranavidas](https://github.com/pagidipranavidas)
+
+LinkedIn: [pagidi pranavi](https://www.linkedin.com/in/pagidi-pranavi-a00b77280)
+
