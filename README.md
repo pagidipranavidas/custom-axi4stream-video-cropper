@@ -43,20 +43,24 @@ The crop window is centered within the input frame:
 │                                      │
 └──────────────────────────────────────┘
        320 px margin
-Key Features
+```
+## Key Features
+
 Custom Verilog RTL implementation
 AXI4-Stream video input and output
 Centered 1920×1080 → 1280×720 cropping
 24-bit pixel-data path
 Parameterized input and crop dimensions
 Horizontal and vertical pixel-position counters
-Crop-window detection
+```
+Crop-window detection:
 AXI4-Stream TVALID/TREADY handshake handling
 TUSER generation for the first pixel of the cropped frame
 TLAST generation for the last pixel of each cropped line
 No internal frame buffer
 RTL simulation and waveform-based verification using Vivado
-Video Configuration
+```
+## Video Configuration
 Parameter	Value
 Input Resolution	1920 × 1080
 Crop Resolution	1280 × 720
@@ -66,7 +70,7 @@ Vertical Margin	180 pixels
 Crop Columns	320 – 1599
 Crop Rows	180 – 899
 
-The crop window is calculated from the input and crop dimensions:
+## The crop window is calculated from the input and crop dimensions:
 
 H_MARGIN = (1920 - 1280) / 2 = 320
 V_MARGIN = (1080 - 720) / 2 = 180
@@ -206,18 +210,19 @@ custom-axi4stream-video-cropper/
 │   └── cropper_waveform.png
 │
 └── README.md
+```
 Tools & Technologies
 
 Verilog HDL · AXI4-Stream · FPGA RTL Design · Video Processing · AMD/Xilinx Vivado · RTL Simulation · Waveform Analysis
-
-Learning Outcomes
+```
+## Learning Outcomes
 Implemented a custom AXI4-Stream video-processing block in Verilog.
 Applied AXI4-Stream TVALID/TREADY handshake concepts to a streaming video path.
 Implemented coordinate-based pixel selection using horizontal and vertical counters.
 Generated output SOF/EOL markers using TUSER and TLAST.
 Verified a parameterized 1920×1080 to 1280×720 crop operation through RTL simulation.
 Developed a deterministic AXI4-Stream video testbench for functional verification.
-```
+
 ## Author
 **Pranavi Pagidi**
 
