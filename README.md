@@ -186,7 +186,7 @@ Design Characteristics
 The cropper uses a combinational data path for the AXI4-Stream output.
 
 No frame buffer or video memory is used.
-
+```text
 Input Pixel
      │
      ├── Crop Window?
@@ -194,9 +194,9 @@ Input Pixel
      ├── NO ──► Accept / Drop
      │
      └── YES ─► AXI4-Stream Output
-
+```
 This makes the design suitable as a lightweight RTL video-processing block where the crop region is known from the configured parameters.
-
+```text
 Repository Structure
 custom-axi4stream-video-cropper/
 │
@@ -210,6 +210,7 @@ custom-axi4stream-video-cropper/
 │   └── cropper_waveform.png
 │
 └── README.md
+```
 ```
 Tools & Technologies
 
