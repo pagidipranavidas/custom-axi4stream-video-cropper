@@ -217,7 +217,7 @@ Implemented coordinate-based pixel selection using horizontal and vertical count
 Generated output SOF/EOL markers using TUSER and TLAST.
 Verified a parameterized 1920×1080 to 1280×720 crop operation through RTL simulation.
 Developed a deterministic AXI4-Stream video testbench for functional verification.
-
+```
 ## Author
 **Pranavi Pagidi**
 
